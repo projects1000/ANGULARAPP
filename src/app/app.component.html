@@ -17,39 +17,81 @@
     <button class="tab">Contact Us</button>
   </div>
 
- <div class="home-content">
+  <!-- Home Content -->
+  <div class="home-content">
     <h1>Welcome to Our Website</h1>
-    <p>This is the home page content.</p>
+    <p>This is the home page content. Explore Angular bindings below 👇</p>
   </div>
   
- {{message}} {{description}}
+  <!-- Angular Demo Section -->
+  <div class="angular-demo">
+    <h2>Angular Demo</h2>
 
- <!-- Propert Binding -->
+    {{message}} <br>
+    {{description}}
 
- <button        
-  [disabled]="isDisaplay"
-  [style.backgroundColor]="mycolor"
-  [style.color]="'white'"
-  [hidden]="isHidden"
-  >
-  Click Me
-</button>
+    <br><br>
 
-<!-- Event Binding -->
-<button  (click) ="myButtonClick()">
-  Click My Button
-</button>
+    <!-- Property Binding -->
+    <button
+      [disabled]="isDisaplay"
+      [style.backgroundColor]="mycolor"
+      [style.color]="'white'"
+      [hidden]="isHidden">
+      Property Binding Button
+    </button>
 
-<div (mouseover)="onMouseOver()">
-  Hover over me
-</div>
+    <!-- Event Binding -->
+    <button (click)="myButtonClick()" style="background:#28a745; color:white;">
+      Event Binding Button
+    </button>
 
+    <!-- Mouse Hover -->
+    <div class="hover-box" (mouseover)="onMouseOver()">
+      Hover over me
+    </div>
 
-<!--Two way data binding-->
+    <!-- Two-way Data Binding -->
+    <input type="text" [(ngModel)]="inputVariable" placeholder="Enter your name">
 
-<input type="text" [(ngModel)] ="inputVariable"  placeholder="Enter your name">
+    <p>Hello, {{inputVariable}} 👋</p>
 
+    <!-- ngModel Demo -->
+    <label>User ID:</label>
+    <input type="text" name="userid" ngModel>
+  </div>
 
- {{inputVariable}} 
+  <!-- Form submit -->
+<form #loginForm="ngForm" (ngSubmit)="onSubmit(loginForm)">
+    <!-- User ID -->
+    <div style="margin-bottom: 15px;">
+      <label for="userId">User ID:</label><br />
+      <input
+        type="text"
+        id="userId"
+        name="userId"
+        ngModel
+        required
+        style="width: 100%; padding: 6px;"
+      />
+    </div>
+
+    <!-- Password -->
+    <div style="margin-bottom: 15px;">
+      <label for="password">Password:</label><br />
+      <input
+        type="password"
+        id="password"
+        name="password"
+        ngModel
+        required
+        style="width: 100%; padding: 6px;"
+      />
+    </div>
+  <button type="submit" [disabled]="loginForm.invalid" style="padding: 8px 15px;">
+      Submit
+    </button>
+  </form>
+
 </body>
 </html>

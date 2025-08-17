@@ -63,3 +63,100 @@ body {
       border-radius: 5px;
       color: #701d1d;
     }
+
+     body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f4f7fb;
+      color: #333;
+    }
+
+    /* Navbar */
+    .tab-menu {
+      display: flex;
+      justify-content: center;
+      background: #0066cc;
+      padding: 15px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    .tab {
+      background: transparent;
+      border: none;
+      color: white;
+      font-size: 16px;
+      margin: 0 15px;
+      padding: 8px 12px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .tab:hover, .tab.active {
+      background: #004a99;
+      border-radius: 5px;
+    }
+
+    /* Home Content */
+    .home-content {
+      text-align: center;
+      padding: 50px 20px;
+    }
+
+    .home-content h1 {
+      font-size: 2.5rem;
+      color: #4400cc;
+      margin-bottom: 10px;
+    }
+
+    .home-content p {
+      font-size: 1.2rem;
+      color: #555;
+    }
+
+    /* Angular Demo Section */
+    .angular-demo {
+      max-width: 600px;
+      margin: 30px auto;
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+
+    .angular-demo h2 {
+      text-align: center;
+      color: #0066cc;
+    }
+
+    button {
+      margin: 10px 5px;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 14px;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      opacity: 0.9;
+    }
+
+    input {
+      width: 100%;
+      padding: 10px;
+      margin-top: 10px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 14px;
+    }
+
+    .hover-box {
+      margin-top: 15px;
+      padding: 15px;
+      background: #e6f0ff;
+      text-align: center;
+      border-radius: 6px;
+      cursor: pointer;
+    }
